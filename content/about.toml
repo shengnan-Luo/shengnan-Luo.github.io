@@ -4,6 +4,7 @@ title = "About"
 [profile]
 research_interests = [
   "Biomedical Applications of Large Language Models",
+  "AI for Science",
   "Integrative Multi-omics"
 ]
 
@@ -18,6 +19,7 @@ id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
+order = ["zengMouseAtlas", "luo2025longread", "fengDrugResponse"]
 limit = 5
 
 [[sections]]

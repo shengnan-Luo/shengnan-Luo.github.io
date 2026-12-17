@@ -4,6 +4,7 @@ title = "关于我"
 [profile]
 research_interests = [
   "大语言模型的生物医学应用",
+  "AI for Science",
   "整合多组学研究"
 ]
 
@@ -18,6 +19,7 @@ id = "featured_publications"
 type = "publications"
 title = "精选论文"
 filter = "selected"
+order = ["zengMouseAtlas", "luo2025longread", "fengDrugResponse"]
 limit = 5
 
 [[sections]]

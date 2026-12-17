@@ -12,6 +12,7 @@ interface SectionConfig {
   title?: string;
   source?: string;
   filter?: string;
+  order?: string[];
   limit?: number;
   content?: string;
   publications?: Publication[];
@@ -45,6 +46,10 @@ function processSections(sections: SectionConfig[], locale?: string): SectionCon
         const filteredPubs = section.filter === 'selected'
           ? allPubs.filter((p) => p.selected)
           : allPubs;
+        if (section.order?.length) {
+          const rank = new Map(section.order.map((id, index) => [id, index]));
+          filteredPubs.sort((a, b) => (rank.get(a.id) ?? rank.size) - (rank.get(b.id) ?? rank.size));
+        }
         return {
           ...section,
           publications: filteredPubs.slice(0, section.limit || 5),

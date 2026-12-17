@@ -39,7 +39,8 @@ export default function About({ content, title }: AboutProps) {
                             />
                         ),
                         blockquote: ({ children }) => (
-                            <aside className="rounded-r-lg border-l-4 border-accent bg-accent/10 px-4 py-3 dark:bg-accent/15 [&>p:first-child]:mb-1 [&>p:first-child]:text-balance sm:[&>p:first-child]:text-lg [&_strong]:font-bold">
+                            <aside className="relative pl-6">
+                                <span aria-hidden="true" className="absolute left-1 top-[0.5625em] size-2 rounded-full bg-emerald-600 ring-4 ring-emerald-600/10 dark:bg-emerald-400 dark:ring-emerald-400/15" />
                                 {children}
                             </aside>
                         ),
